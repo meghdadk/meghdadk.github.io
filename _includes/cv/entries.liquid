@@ -1,0 +1,27 @@
+{% for entry in entries %}
+  <div class="card-text font-weight-light mb-3">
+    {% assign entry_title = entry.company | default: entry.institution | default: entry.title | default: entry.name | default: entry.label %}
+    {% if entry_title %}
+      {% if entry.url %}
+        <a href="{{ entry.url }}" target="_blank" rel="noopener noreferrer"><strong>{{ entry_title }}</strong></a>
+      {% else %}
+        <strong>{{ entry_title }}</strong>
+      {% endif %}
+    {% endif %}
+    {% if entry.position %}<div>{{ entry.position }}</div>{% endif %}
+    {% if entry.studyType or entry.area %}<div>{{ entry.studyType }}{% if entry.studyType and entry.area %} in {% endif %}{{ entry.area }}</div>{% endif %}
+    {% if entry.publisher %}<div>{{ entry.publisher }}</div>{% endif %}
+    {% if entry.location %}<div>{{ entry.location }}</div>{% endif %}
+    {% if entry.start_date or entry.end_date %}<div>{{ entry.start_date }}{% if entry.end_date %} – {{ entry.end_date }}{% endif %}</div>{% endif %}
+    {% if entry.date %}<div>{{ entry.date }}</div>{% endif %}
+    {% if entry.releaseDate %}<div>{{ entry.releaseDate }}</div>{% endif %}
+    {% if entry.keywords %}<div>{{ entry.keywords }}</div>{% endif %}
+    {% if entry.details %}<div>{{ entry.details }}</div>{% endif %}
+    {% if entry.summary %}<div>{{ entry.summary | markdownify }}</div>{% endif %}
+    {% if entry.highlights.size > 0 %}
+      <ul class="mb-0">
+        {% for highlight in entry.highlights %}<li>{{ highlight | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+{% endfor %}

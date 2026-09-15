@@ -260,7 +260,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Experience</h3>
             <div>
               {% assign entries = exp %}
-              {% include cv/experience.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -278,31 +278,31 @@ layout: default
             <div>
               {% if section_title == 'Education' %}
                 {% assign entries = section_entries %}
-                {% include cv/education.liquid %}
+                {% include cv/entries.liquid %}
               {% elsif section_title == 'Awards' or section_title == 'Honors and Awards' %}
                 {% assign entries = section_entries %}
-                {% include cv/awards.liquid %}
+                {% include cv/entries.liquid %}
               {% elsif section_title == 'Publications' %}
                 {% assign entries = section_entries %}
-                {% include cv/publications.liquid %}
+                {% include cv/entries.liquid %}
               {% elsif section_title == 'Skills' %}
                 {% assign entries = section_entries %}
-                {% include cv/skills.liquid %}
+                {% include cv/entries.liquid %}
               {% elsif section_title == 'Languages' %}
                 {% assign entries = section_entries %}
-                {% include cv/languages.liquid %}
+                {% include cv/entries.liquid %}
               {% elsif section_title == 'Interests' or section_title == 'Academic Interests' %}
                 {% assign entries = section_entries %}
-                {% include cv/interests.liquid %}
+                {% include cv/entries.liquid %}
               {% elsif section_title == 'Certificates' %}
                 {% assign entries = section_entries %}
-                {% include cv/certificates.liquid %}
+                {% include cv/entries.liquid %}
               {% elsif section_title == 'Projects' or section_title == 'Open Source Projects' %}
                 {% assign entries = section_entries %}
-                {% include cv/projects.liquid %}
+                {% include cv/entries.liquid %}
               {% elsif section_title == 'References' %}
                 {% assign entries = section_entries %}
-                {% include cv/references.liquid %}
+                {% include cv/entries.liquid %}
               {% else %}
                 {% for entry in section_entries %}
                   {% if entry.bullet %}
@@ -437,7 +437,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Experience</h3>
             <div>
               {% assign entries = work %}
-              {% include cv/experience.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -447,7 +447,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Education</h3>
             <div>
               {% assign entries = site.data.resume.education %}
-              {% include cv/education.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -457,7 +457,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Awards</h3>
             <div>
               {% assign entries = site.data.resume.awards %}
-              {% include cv/awards.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -467,7 +467,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Publications</h3>
             <div>
               {% assign entries = site.data.resume.publications %}
-              {% include cv/publications.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -477,7 +477,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Skills</h3>
             <div>
               {% assign entries = site.data.resume.skills %}
-              {% include cv/skills.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -487,7 +487,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Languages</h3>
             <div>
               {% assign entries = site.data.resume.languages %}
-              {% include cv/languages.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -497,7 +497,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Interests</h3>
             <div>
               {% assign entries = site.data.resume.interests %}
-              {% include cv/interests.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -507,7 +507,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Certificates</h3>
             <div>
               {% assign entries = site.data.resume.certificates %}
-              {% include cv/certificates.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -517,7 +517,7 @@ layout: default
             <h3 class="card-title font-weight-medium">Projects</h3>
             <div>
               {% assign entries = site.data.resume.projects %}
-              {% include cv/projects.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}
@@ -527,7 +527,7 @@ layout: default
             <h3 class="card-title font-weight-medium">References</h3>
             <div>
               {% assign entries = site.data.resume.references %}
-              {% include cv/references.liquid %}
+              {% include cv/entries.liquid %}
             </div>
           </div>
         {% endif %}

@@ -4,7 +4,7 @@ baseurl: ""
 url: "https://meghdadk.github.io"
 
 # Use al-folio as remote theme
-remote_theme: alshedivat/al-folio
+remote_theme: alshedivat/al-folio@v0.16.3
 plugins:
   - jekyll-remote-theme
   - jekyll/scholar
