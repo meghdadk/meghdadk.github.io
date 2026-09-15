@@ -440,7 +440,7 @@ social: false
     </div>
 
     <div class="home-hero-visual">
-      <img class="home-portrait" src="/assets/images/profile_photo.jpeg" alt="Portrait of Meghdad Kurmanji">
+      <img class="home-portrait" src="/assets/images/profile_photo.png" alt="Portrait of Meghdad Kurmanji">
     </div>
   </section>
 
