@@ -4,7 +4,7 @@ title: about
 permalink: /
 nav: true
 nav_order: 1
-subtitle: AI Research Scientist at IQVIA | Visiting Researcher at University of Cambridge
+subtitle: Senior Postdoctoral Researcher at the University of Cambridge · Senior AI Research Scientist at IQVIA
 news: false
 selected_papers: false
 social: false
@@ -416,22 +416,22 @@ social: false
 <div class="homepage-shell">
   <section class="home-card home-hero">
     <div class="home-hero-copy">
-      <p class="home-kicker">AI Research Scientist</p>
-      <h2 class="home-hero-title">AI Scientist building scalable generative AI systems</h2>
+      <p class="home-kicker">AI safety · Machine learning systems</p>
+      <h2 class="home-hero-title">AI safety research for models and agents</h2>
       <p>
-        I work across the full machine learning lifecycle, from designing new models to building production-grade
-        pipelines for enterprise AI systems. My recent work spans large-scale model training, multimodal learning,
-        agentic LLM systems, and safety-critical AI.
+        I study how to evaluate and improve the safety of AI systems. My research spans runtime oversight of
+        tool-using agents, machine unlearning and privacy, and benchmarks for testing whether safeguards work.
       </p>
       <p>
-        My research has focused on machine unlearning, decentralized LLM pre-training, privacy-preserving learning,
-        and AI safety, with publications in venues including NeurIPS, ICLR, and SIGMOD and funded work on
-        privacy-preserving and safety-critical machine learning systems.
+        I am a part-time Senior Postdoctoral Researcher at the University of Cambridge and a Senior AI
+        Research Scientist at IQVIA. My background in distributed training and applied ML systems informs how
+        I design and evaluate safeguards that need to work under real latency and compute constraints.
       </p>
 
       <div class="home-pill-row">
         <a class="home-pill" href="mailto:mk2296@cam.ac.uk">Email</a>
-        <a class="home-pill" href="/assets/pdf/CV.pdf">CV</a>
+        <a class="home-pill" href="{{ '/cv/' | relative_url }}">CV</a>
+        <a class="home-pill" href="{{ '/assets/pdf/CV.pdf' | relative_url }}">Download CV (PDF)</a>
         <a class="home-pill" href="https://scholar.google.com/citations?user=7t9HbecAAAAJ&hl=en">Google Scholar</a>
         <a class="home-pill" href="https://github.com/meghdadk">GitHub</a>
         <a class="home-pill" href="https://www.linkedin.com/in/meghdad-kurmanji-948380113/">LinkedIn</a>
@@ -444,20 +444,21 @@ social: false
     </div>
   </section>
 
-  <section class="home-section">
-    <h2>News</h2>
-
-    <div class="news-shell">
-      <ol class="news-list">
-        {% assign sorted_news = site.news | sort: "date" | reverse %}
-        {% for item in sorted_news limit: 5 %}
-          <li class="news-item">
-            <span class="news-date">{{ item.date | date: "%B %Y" }}</span>
-            <div class="news-copy">{{ item.content }}</div>
-          </li>
-        {% endfor %}
-      </ol>
-      <a class="news-link" href="/news/">View all news</a>
+  <section class="home-section" aria-labelledby="research">
+    <h2 id="research">Research</h2>
+    <div class="home-publications">
+      <article class="publication-card">
+        <h3>Agent safety and runtime oversight</h3>
+        <p class="publication-summary mt-3">I build event-level evaluations for tool-using agents and study how safeguard models and linear probes can flag unsafe actions as they happen, without waiting for a complete trajectory.</p>
+      </article>
+      <article class="publication-card">
+        <h3>Machine unlearning and privacy</h3>
+        <p class="publication-summary mt-3">I investigate what it means for a model to forget, how to verify that removal holds, and what it costs in retained utility. I also study how empirical evidence can inform regulatory requirements.</p>
+      </article>
+      <article class="publication-card">
+        <h3>Evaluating safeguards</h3>
+        <p class="publication-summary mt-3">I study how to benchmark safeguards, including protections against unauthorised model distillation, and how to measure whether they remain effective without blocking legitimate use.</p>
+      </article>
     </div>
   </section>
 
@@ -466,12 +467,12 @@ social: false
 
     <div class="home-publications">
       <article class="publication-card">
-        <h3><a href="https://openreview.net/forum?id=5A7xphgC0V">DEPT: Decoupled Embeddings for Pre-training Language Models</a></h3>
-        <span class="publication-badge">ICLR 2025</span>
-        <p class="publication-authors">Meghdad Kurmanji et al.</p>
-        <p class="publication-summary">Research on pre-training language models with decoupled embeddings, recognized among the top 1 percent of submissions.</p>
+        <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/3ed6a903be20e1478aa6793f14938091-Abstract-Conference.html">LLM Unlearning via Neural Activation Redirection (LUNAR)</a></h3>
+        <span class="publication-badge">NeurIPS 2025</span>
+        <p class="publication-authors">William F. Shen, Xinchi Qiu, Meghdad Kurmanji et al.</p>
+        <p class="publication-summary">Studies activation redirection as a way to remove selected knowledge from language models while preserving useful behaviour.</p>
         <div class="publication-links">
-          <a href="https://openreview.net/forum?id=5A7xphgC0V">Paper</a>
+          <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/3ed6a903be20e1478aa6793f14938091-Abstract-Conference.html">Paper</a>
         </div>
       </article>
 
@@ -520,4 +521,21 @@ social: false
       </article>
     </div>
   </section>
+  <section class="home-section">
+    <h2>News</h2>
+
+    <div class="news-shell">
+      <ol class="news-list">
+        {% assign sorted_news = site.news | sort: "date" | reverse %}
+        {% for item in sorted_news limit: 5 %}
+          <li class="news-item">
+            <span class="news-date">{{ item.date | date: "%B %Y" }}</span>
+            <div class="news-copy">{{ item.content }}</div>
+          </li>
+        {% endfor %}
+      </ol>
+      <a class="news-link" href="/news/">View all news</a>
+    </div>
+  </section>
+
 </div>

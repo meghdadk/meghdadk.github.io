@@ -1,0 +1,93 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.74in]{geometry}
+\usepackage{enumitem,needspace,xcolor,titlesec,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=ink,linkcolor=ink,
+  pdftitle={Meghdad Kurmanji - Curriculum Vitae},pdfauthor={Meghdad Kurmanji}]{hyperref}
+\definecolor{ink}{HTML}{163D65}
+\definecolor{soft}{HTML}{414D59}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=2pt,topsep=2pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{ink}}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{soft} Meghdad Kurmanji}
+\fancyfoot[R]{\footnotesize\color{soft}\thepage}
+\newcommand{\role}[2]{\Needspace{3\baselineskip}\noindent\textbf{#1}\hfill{\small\color{soft} #2}\par}
+\newcommand{\pub}[2]{\noindent #1\par\vspace{-2pt}{\small\color{soft} #2}\par}
+\begin{document}
+{\Huge\bfseries\color{ink} Meghdad Kurmanji}\par
+Cambridge, UK\par
+\href{mailto:mk2296@cam.ac.uk}{Email} \enspace|\enspace
+\href{https://meghdadk.github.io/}{Website} \enspace|\enspace
+\href{https://scholar.google.com/citations?user=7t9HbecAAAAJ}{full publication list}
+\section{Research and Professional Experience}
+\textbf{\color{ink} University of Cambridge}\par
+\role{Senior Postdoctoral Researcher (part-time)}{2026--Present}
+\begin{itemize}
+\item Build event-level benchmarks for tool-using AI agents, with labels tied to individual actions and the evidence available at each point in a trajectory.
+\item Develop and evaluate streaming safety monitors using safeguard models and linear probes, measuring detection accuracy, false alarms, warning timing and inference overhead.
+\item Evaluate the reliability of safeguards and the privacy and utility trade-offs of machine unlearning.
+\item Investigate whether safety representations and linear probes can transfer across models after alignment.
+\item Supervise PhD, MPhil and undergraduate researchers. Projects I have mentored have led to papers at leading research venues.
+\end{itemize}
+\role{Postdoctoral Researcher, CaMLSys}{2024--2026}
+\begin{itemize}
+\item Co-led Foresight-supported research on mechanistic machine unlearning and CambridgeFlower work on decentralised language-model training.
+\item Contributed to communication-efficient optimisers and distributed training pipelines for foundation models.
+\item Teach practical Machine Learning Systems Principles sessions, including PyTorch profiling, optimisation and model deployment.
+\end{itemize}
+\textbf{\color{ink} IQVIA}\par
+\role{Senior AI Research Scientist}{2026--Present}
+\begin{itemize}
+\item Develop language models and evaluation pipelines for longitudinal clinical timelines, including evidence verification and failure analysis.
+\item Built LangGraph and retrieval pipelines for extracting and verifying information from documents.
+\item Developed supervised fine-tuning and reinforcement learning workflows for clinical reasoning.
+\end{itemize}
+\textbf{\color{ink} University of Warwick}\par
+\role{Graduate Research Assistant}{2020--2024}
+\begin{itemize}
+\item Developed SCRUB for machine unlearning and DDUp for adapting learned database systems to changing data.
+\item Led an experimental study of machine unlearning in learned databases and co-organised the NeurIPS Machine Unlearning Workshop and Competition.
+\end{itemize}
+\section{Education}
+\textbf{PhD, Computer Science}, University of Warwick \hfill {\small 2020--2024}\par
+\emph{Thesis: Progressing from static to dynamic machine learning based data systems}\par
+\textbf{MSc, Computer Science}, Tarbiat Modares University \hfill {\small 2014--2017}\par
+\textbf{BSc, Computer Engineering}, Isfahan University of Technology \hfill {\small 2010--2014}\par
+\newpage
+\section{Selected Publications}
+\pub{\href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/3ed6a903be20e1478aa6793f14938091-Abstract-Conference.html}{LLM Unlearning via Neural Activation Redirection (LUNAR)}}{NeurIPS 2025}
+\pub{\href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/9ded239c04ffa90ba51125d13c6c0c39-Abstract-Position_Paper_Track.html}{Bridge the Gaps between Machine Unlearning and AI Regulation}}{NeurIPS 2025, position paper}
+\pub{\href{https://arxiv.org/abs/2406.01257}{What Makes Unlearning Hard and What to Do About It}}{NeurIPS 2024}
+\pub{\href{https://doi.org/10.1145/3639304}{Machine Unlearning in Learned Databases: An Experimental Analysis}}{SIGMOD 2024}
+\pub{\href{https://papers.nips.cc/paper_files/paper/2023/hash/062d711fb777322e2152435459e6e9d9-Abstract-Conference.html}{Towards Unbounded Machine Unlearning (SCRUB)}}{NeurIPS 2023}
+\pub{\href{https://proceedings.iclr.cc/paper_files/paper/2026/hash/46a64917ae77556266a5fb4cbc99a201-Abstract-Conference.html}{DES-LOC: Desynced Low Communication Adaptive Optimizers for Foundation Models}}{ICLR 2026}
+\pub{\href{https://arxiv.org/abs/2510.05361}{MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates}}{ICLR 2026}
+\pub{\href{https://openreview.net/forum?id=5A7xphgC0V}{DEPT: Decoupled Embeddings for Pre-training Language Models}}{ICLR 2025, oral}
+\pub{\href{https://doi.org/10.1007/978-3-032-38410-2_14}{Task-Centric Personalized Federated Fine-Tuning of Language Models (FedRouter)}}{ICANN 2026}
+\pub{\href{https://wrap.warwick.ac.uk/id/eprint/172075/}{Detect, Distill and Update: Learned DB Systems Facing Out of Distribution Data}}{SIGMOD 2023}
+\section{Honours and Research Leadership}
+\begin{itemize}
+\item ICML Gold Reviewer recognition (2026)
+\item Co-lead, Foresight Institute project on mechanistic machine unlearning (2026)
+\item SIGMOD Jim Gray Doctoral Dissertation Award honourable mention (2025)
+\item NeurIPS Top Reviewer recognition (2025)
+\item Co-lead, SPRIND-supported CambridgeFlower programme (2024--2025)
+\item First place, PETs Challenge (2023)
+\item Co-organiser, NeurIPS Machine Unlearning Workshop and Competition (2023)
+\item Best Presentation Award, Warwick Postgraduate Colloquium in Computer Science (2021)
+\item Doctoral scholarship, University of Warwick (2020--2024)
+\end{itemize}
+\section{Academic Service}
+Reviewer for NeurIPS, ICLR, ICML and TMLR. Former programme committee member, ACM AsiaCCS.
+\section{Earlier Engineering Experience}
+\textbf{Data Engineer}, Iran Telecommunication Research Center \hfill {\small 2019--2020}\par
+\textbf{Machine Learning Engineer}, Refah Retail Chain Stores \hfill {\small 2017--2019}\par
+\textbf{Deep Learning Engineer}, Sensifai \hfill {\small 2016--2017}\par
+\end{document}
