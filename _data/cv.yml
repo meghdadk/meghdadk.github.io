@@ -1,14 +1,14 @@
 ---
 cv:
   name: Meghdad Kurmanji
-  label: Machine Learning Systems and AI Safety Researcher
+  label: AI Safety and Machine Learning Systems Researcher
   email: mk2296@cam.ac.uk
   website: https://meghdadk.github.io
   location: Cambridge, UK
   sections:
     Experience:
     - company: University of Cambridge
-      position: Senior Postdoctoral Researcher (part-time)
+      position: Senior Postdoctoral Researcher
       location: Cambridge, UK
       start_date: '2026'
       end_date: present
@@ -184,12 +184,12 @@ cv:
       releaseDate: '2023'
       url: https://wrap.warwick.ac.uk/id/eprint/172075/
     Skills:
-    - name: Model training
-      keywords: Continued pre-training, supervised fine-tuning, GRPO, distributed training
     - name: AI safety
       keywords: Agent evaluation, runtime monitoring, linear probes, machine unlearning
-    - name: ML systems
-      keywords: PyTorch, Transformers, LoRA, vLLM, DDP/FSDP, LangGraph
+    - name: Distributed training and ML systems
+      keywords: PyTorch, DDP/FSDP, Transformers, vLLM, LangGraph
+    - name: Model training
+      keywords: Continued pre-training, supervised fine-tuning, LoRA, GRPO
     - name: Languages and infrastructure
       keywords: Python, C++, SQL, Bash, Slurm, Docker
     Academic Service:

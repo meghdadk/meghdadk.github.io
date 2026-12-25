@@ -380,15 +380,15 @@ social: false
 <div class="homepage-shell">
   <section class="home-card home-hero">
     <div class="home-hero-copy">
-      <h2 class="home-hero-title">Model training, machine learning systems, and AI safety</h2>
+      <h2 class="home-hero-title">AI safety, distributed training, and clinical language models</h2>
       <p>
-        I am a Senior AI Research Scientist at IQVIA and a part-time Senior Postdoctoral Researcher at the
-        University of Cambridge. At IQVIA, I train and adapt language models for longitudinal clinical data
-        and evaluate how well they reason over patient timelines.
+        I am a Senior Postdoctoral Researcher at the University of Cambridge and a Senior AI Research
+        Scientist at IQVIA.
       </p>
       <p>
-        My research spans communication-efficient and decentralised model training, runtime monitoring of
-        tool-using agents, and machine unlearning and privacy.
+        At Cambridge, I study AI safety, including runtime monitoring and machine unlearning, and distributed
+        training for foundation models. At IQVIA, I train and adapt language models for longitudinal clinical data
+        and evaluate how well they reason over patient timelines.
       </p>
 
       <div class="home-pill-row">
@@ -411,20 +411,20 @@ social: false
     <h2 id="research">Research</h2>
     <div class="home-publications home-research">
       <article class="publication-card">
-        <h3>Model training and adaptation</h3>
-        <p class="publication-summary mt-3">At IQVIA, I continue pre-training clinical language models, use supervised fine-tuning and reinforcement learning for clinical reasoning, and evaluate models on longitudinal patient timelines.</p>
-      </article>
-      <article class="publication-card">
-        <h3>Distributed and decentralised learning</h3>
-        <p class="publication-summary mt-3">I study foundation-model training across machines with limited bandwidth. My work includes communication-efficient optimisers, decentralised pre-training, and federated mixtures of experts.</p>
-      </article>
-      <article class="publication-card">
         <h3>Agent safety and runtime oversight</h3>
         <p class="publication-summary mt-3">I build action-level evaluations for tool-using agents and test whether safeguard models and linear probes can flag unsafe actions early.</p>
       </article>
       <article class="publication-card">
+        <h3>Distributed and decentralised training</h3>
+        <p class="publication-summary mt-3">I study foundation-model training across machines with limited bandwidth. My work includes communication-efficient optimisers, decentralised pre-training, and federated mixtures of experts.</p>
+      </article>
+      <article class="publication-card">
         <h3>Machine unlearning and privacy</h3>
         <p class="publication-summary mt-3">I study how to verify that models forget data and how to evaluate defences against unauthorised distillation while preserving model utility.</p>
+      </article>
+      <article class="publication-card">
+        <h3>Clinical language model training</h3>
+        <p class="publication-summary mt-3">At IQVIA, I continue pre-training clinical language models, use supervised fine-tuning and reinforcement learning for clinical reasoning, and evaluate models on longitudinal patient timelines.</p>
       </article>
     </div>
   </section>
@@ -433,24 +433,6 @@ social: false
     <h2>Selected Publications</h2>
 
     <div class="home-publications">
-      <article class="publication-card">
-        <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/46a64917ae77556266a5fb4cbc99a201-Abstract-Conference.html">DES-LOC</a></h3>
-        <span class="publication-badge">ICLR 2026</span>
-        <p class="publication-summary">An adaptive optimiser for foundation-model training that reduces how often workers need to communicate.</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="https://arxiv.org/abs/2606.19025">FoMoE</a></h3>
-        <span class="publication-badge">2026 preprint</span>
-        <p class="publication-summary">Federated pre-training for mixtures of experts, where participants train subsets of the model.</p>
-      </article>
-
-      <article class="publication-card">
-        <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/20ceffa1fcec0f882868e5b891e3e7fa-Abstract-Conference.html">DEPT</a></h3>
-        <span class="publication-badge">ICLR 2025 oral</span>
-        <p class="publication-summary">Decouples token embeddings from the shared model to make decentralised language-model pre-training more flexible.</p>
-      </article>
-
       <article class="publication-card">
         <h3><a href="https://arxiv.org/abs/2612.08698">DiSteal</a></h3>
         <span class="publication-badge">2026 preprint</span>
@@ -467,6 +449,24 @@ social: false
         <h3><a href="https://arxiv.org/abs/2609.03662">Extracting Forgotten Prompts</a></h3>
         <span class="publication-badge">2026 preprint</span>
         <p class="publication-summary">Tests whether prompts can still be recovered from models after targeted unlearning.</p>
+      </article>
+
+      <article class="publication-card">
+        <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/46a64917ae77556266a5fb4cbc99a201-Abstract-Conference.html">DES-LOC</a></h3>
+        <span class="publication-badge">ICLR 2026</span>
+        <p class="publication-summary">An adaptive optimiser for foundation-model training that reduces how often workers need to communicate.</p>
+      </article>
+
+      <article class="publication-card">
+        <h3><a href="https://arxiv.org/abs/2606.19025">FoMoE</a></h3>
+        <span class="publication-badge">2026 preprint</span>
+        <p class="publication-summary">Federated pre-training for mixtures of experts, where participants train subsets of the model.</p>
+      </article>
+
+      <article class="publication-card">
+        <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/20ceffa1fcec0f882868e5b891e3e7fa-Abstract-Conference.html">DEPT</a></h3>
+        <span class="publication-badge">ICLR 2025 oral</span>
+        <p class="publication-summary">Decouples token embeddings from the shared model to make decentralised language-model pre-training more flexible.</p>
       </article>
     </div>
     <a class="news-link home-section-link" href="{{ '/publications/' | relative_url }}">View all publications</a>
