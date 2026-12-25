@@ -13,14 +13,6 @@ layout: default
         gap: 2rem;
       }
 
-      .publications-shell .publications-intro {
-        max-width: 52rem;
-        margin: 0;
-        color: var(--global-text-color-light, #5f6b7a);
-        font-size: 1rem;
-        line-height: 1.7;
-      }
-
       .publications-shell h2.bibliography {
         margin: 1rem 0 0;
         padding-bottom: 0.75rem;
@@ -184,10 +176,6 @@ layout: default
       }
     </style>
 
-    <p class="publications-intro">
-      Publications are grouped by year. Each entry includes a preview image slot, and entries without one fall back to
-      the default placeholder.
-    </p>
     {% bibliography --template bib --group_by year --group_order descending %}
   </article>
 </div>

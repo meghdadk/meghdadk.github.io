@@ -1,7 +1,7 @@
 ---
 cv:
   name: Meghdad Kurmanji
-  label: AI Safety and Machine Learning Systems Researcher
+  label: Machine Learning Systems and AI Safety Researcher
   email: mk2296@cam.ac.uk
   website: https://meghdadk.github.io
   location: Cambridge, UK
@@ -18,8 +18,8 @@ cv:
       - Develop and evaluate streaming safety monitors using safeguard models and
         linear probes, measuring detection accuracy, false alarms, warning timing
         and inference overhead.
-      - Evaluate the reliability of safeguards and the privacy and utility trade-offs
-        of machine unlearning.
+      - Study whether unlearned models still leak information and evaluate defences
+        against unauthorised model distillation through DiSteal.
       - Investigate whether safety representations and linear probes can transfer
         across models after alignment.
       - Supervise PhD, MPhil and undergraduate researchers. Projects I have mentored
@@ -30,12 +30,16 @@ cv:
       start_date: '2026'
       end_date: present
       highlights:
-      - Develop language models and evaluation pipelines for longitudinal clinical
-        timelines, including evidence verification and failure analysis.
+      - Continue pre-training and post-training Qwen-based language models for
+        longitudinal clinical timelines, including domain adaptation with clinical codes.
+      - Fine-tune Nemotron-H on public clinical-trial data using LoRA and distributed
+        training with PyTorch FSDP2.
+      - Develop clinical reasoning models using supervised fine-tuning on synthetic
+        traces and reinforcement learning with GRPO.
+      - Lead simulation studies that evaluate electronic health record foundation
+        models for digital-twin use cases.
       - Built agentic document extraction and verification workflows using LangGraph
         and retrieval pipelines.
-      - Developed supervised fine-tuning and reinforcement-learning workflows for
-        clinical reasoning and synthetic-trace verification.
     - company: University of Cambridge
       position: Postdoctoral Researcher, CaMLSys
       location: Cambridge, UK
@@ -117,6 +121,26 @@ cv:
     - title: Doctoral scholarship, University of Warwick
       date: 2020–2024
     Publications:
+    - title: 'DiSteal: Evaluating Unauthorised Distillation and Its Defences'
+      publisher: arXiv preprint
+      releaseDate: '2026'
+      url: https://arxiv.org/abs/2612.08698
+    - title: Extracting Forgotten Prompts from Targeted Unlearned Models
+      publisher: arXiv preprint
+      releaseDate: '2026'
+      url: https://arxiv.org/abs/2609.03662
+    - title: 'The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators'
+      publisher: arXiv preprint
+      releaseDate: '2026'
+      url: https://arxiv.org/abs/2606.26294
+    - title: 'FoMoE: Breaking the Full-Replica Barrier with a Federation of MoEs'
+      publisher: arXiv preprint
+      releaseDate: '2026'
+      url: https://arxiv.org/abs/2606.19025
+    - title: 'Editing as Unlearning: Are Knowledge Editing Methods Strong Baselines for Large Language Model Unlearning?'
+      publisher: AAAI 2026
+      releaseDate: '2026'
+      url: https://ojs.aaai.org/index.php/AAAI/article/view/41097
     - title: LLM Unlearning via Neural Activation Redirection (LUNAR)
       publisher: NeurIPS 2025
       releaseDate: '2025'
@@ -149,7 +173,7 @@ cv:
     - title: 'DEPT: Decoupled Embeddings for Pre-training Language Models'
       publisher: ICLR 2025, oral
       releaseDate: '2025'
-      url: https://openreview.net/forum?id=5A7xphgC0V
+      url: https://proceedings.iclr.cc/paper_files/paper/2025/hash/20ceffa1fcec0f882868e5b891e3e7fa-Abstract-Conference.html
     - title: Task-Centric Personalized Federated Fine-Tuning of Language Models (FedRouter)
       publisher: ICANN 2026
       releaseDate: '2026'
@@ -160,6 +184,8 @@ cv:
       releaseDate: '2023'
       url: https://wrap.warwick.ac.uk/id/eprint/172075/
     Skills:
+    - name: Model training
+      keywords: Continued pre-training, supervised fine-tuning, GRPO, distributed training
     - name: AI safety
       keywords: Agent evaluation, runtime monitoring, linear probes, machine unlearning
     - name: ML systems

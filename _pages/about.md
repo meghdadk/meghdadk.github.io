@@ -113,15 +113,6 @@ social: false
     padding: 0.1rem 0.2rem 0.1rem 0.15rem;
   }
 
-  .home-kicker {
-    margin: 0 0 1rem;
-    color: var(--home-soft);
-    font-size: 0.82rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-  }
-
   .home-hero-title {
     margin: 0 0 1.15rem;
     color: var(--home-text);
@@ -280,6 +271,10 @@ social: false
     gap: 1rem;
   }
 
+  .home-research {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .publication-card {
     display: flex;
     flex-direction: column;
@@ -318,51 +313,20 @@ social: false
     font-weight: 700;
   }
 
-  .publication-authors {
-    margin: 0 0 0.95rem;
-    color: var(--home-soft);
-    font-size: 0.88rem;
-    line-height: 1.48;
-  }
-
   .publication-summary {
-    margin: 0 0 1rem;
+    margin: 0;
     color: var(--home-muted);
     font-size: 0.93rem;
     line-height: 1.6;
   }
 
-  .publication-links {
-    margin-top: auto;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.8rem;
+  .publication-card h3 a:hover,
+  .publication-card h3 a:focus-visible {
+    text-decoration: underline;
   }
 
-  .publication-links a {
-    color: var(--home-muted);
-    font-weight: 600;
-    text-decoration: none;
-  }
-
-  .publication-links a:hover {
-    color: var(--home-text);
-  }
-
-  .publication-card.publication-card-wide {
-    display: grid;
-    place-items: center;
-    min-height: 260px;
-    text-align: center;
-  }
-
-  .publication-card.publication-card-wide a {
-    color: var(--home-text);
-    text-decoration: none;
-    font-size: clamp(1.55rem, 2.4vw, 2.05rem);
-    line-height: 1.05;
-    letter-spacing: -0.04em;
-    font-weight: 700;
+  .home-section-link {
+    margin-top: 1rem;
   }
 
   footer.fixed-bottom {
@@ -416,16 +380,15 @@ social: false
 <div class="homepage-shell">
   <section class="home-card home-hero">
     <div class="home-hero-copy">
-      <p class="home-kicker">AI safety · Machine learning systems</p>
-      <h2 class="home-hero-title">AI safety research for models and agents</h2>
+      <h2 class="home-hero-title">Model training, machine learning systems, and AI safety</h2>
       <p>
-        I study how to evaluate and improve the safety of AI systems. My research spans runtime oversight of
-        tool-using agents, machine unlearning and privacy, and benchmarks for testing whether safeguards work.
+        I am a Senior AI Research Scientist at IQVIA and a part-time Senior Postdoctoral Researcher at the
+        University of Cambridge. At IQVIA, I train and adapt language models for longitudinal clinical data
+        and evaluate how well they reason over patient timelines.
       </p>
       <p>
-        I am a part-time Senior Postdoctoral Researcher at the University of Cambridge and a Senior AI
-        Research Scientist at IQVIA. My background in distributed training and applied ML systems informs how
-        I design and evaluate safeguards that need to work under real latency and compute constraints.
+        My research spans communication-efficient and decentralised model training, runtime monitoring of
+        tool-using agents, and machine unlearning and privacy.
       </p>
 
       <div class="home-pill-row">
@@ -446,18 +409,22 @@ social: false
 
   <section class="home-section" aria-labelledby="research">
     <h2 id="research">Research</h2>
-    <div class="home-publications">
+    <div class="home-publications home-research">
+      <article class="publication-card">
+        <h3>Model training and adaptation</h3>
+        <p class="publication-summary mt-3">At IQVIA, I continue pre-training clinical language models, use supervised fine-tuning and reinforcement learning for clinical reasoning, and evaluate models on longitudinal patient timelines.</p>
+      </article>
+      <article class="publication-card">
+        <h3>Distributed and decentralised learning</h3>
+        <p class="publication-summary mt-3">I study foundation-model training across machines with limited bandwidth. My work includes communication-efficient optimisers, decentralised pre-training, and federated mixtures of experts.</p>
+      </article>
       <article class="publication-card">
         <h3>Agent safety and runtime oversight</h3>
-        <p class="publication-summary mt-3">I build event-level evaluations for tool-using agents and study how safeguard models and linear probes can flag unsafe actions as they happen, without waiting for a complete trajectory.</p>
+        <p class="publication-summary mt-3">I build action-level evaluations for tool-using agents and test whether safeguard models and linear probes can flag unsafe actions early.</p>
       </article>
       <article class="publication-card">
         <h3>Machine unlearning and privacy</h3>
-        <p class="publication-summary mt-3">I investigate what it means for a model to forget, how to verify that removal holds, and what it costs in retained utility. I also study how empirical evidence can inform regulatory requirements.</p>
-      </article>
-      <article class="publication-card">
-        <h3>Evaluating safeguards</h3>
-        <p class="publication-summary mt-3">I study how to benchmark safeguards, including protections against unauthorised model distillation, and how to measure whether they remain effective without blocking legitimate use.</p>
+        <p class="publication-summary mt-3">I study how to verify that models forget data and how to evaluate defences against unauthorised distillation while preserving model utility.</p>
       </article>
     </div>
   </section>
@@ -467,59 +434,42 @@ social: false
 
     <div class="home-publications">
       <article class="publication-card">
-        <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/3ed6a903be20e1478aa6793f14938091-Abstract-Conference.html">LLM Unlearning via Neural Activation Redirection (LUNAR)</a></h3>
-        <span class="publication-badge">NeurIPS 2025</span>
-        <p class="publication-authors">William F. Shen, Xinchi Qiu, Meghdad Kurmanji et al.</p>
-        <p class="publication-summary">Studies activation redirection as a way to remove selected knowledge from language models while preserving useful behaviour.</p>
-        <div class="publication-links">
-          <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/3ed6a903be20e1478aa6793f14938091-Abstract-Conference.html">Paper</a>
-        </div>
+        <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/46a64917ae77556266a5fb4cbc99a201-Abstract-Conference.html">DES-LOC</a></h3>
+        <span class="publication-badge">ICLR 2026</span>
+        <p class="publication-summary">An adaptive optimiser for foundation-model training that reduces how often workers need to communicate.</p>
       </article>
 
       <article class="publication-card">
-        <h3><a href="https://arxiv.org/pdf/2502.12430">Bridge the Gaps between Machine Unlearning and AI Regulation</a></h3>
-        <span class="publication-badge">NeurIPS 2025</span>
-        <p class="publication-authors">Bill Marino, Meghdad Kurmanji, Nicholas D. Lane</p>
-        <p class="publication-summary">Connects machine unlearning research with regulatory requirements and highlights the gap between current technical methods and compliance needs in practice.</p>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2502.12430">PDF</a>
-        </div>
+        <h3><a href="https://arxiv.org/abs/2606.19025">FoMoE</a></h3>
+        <span class="publication-badge">2026 preprint</span>
+        <p class="publication-summary">Federated pre-training for mixtures of experts, where participants train subsets of the model.</p>
       </article>
 
       <article class="publication-card">
-        <h3><a href="https://arxiv.org/pdf/2406.01257">What Makes Unlearning Hard and What to Do About It</a></h3>
-        <span class="publication-badge">NeurIPS 2024</span>
-        <p class="publication-authors">Kai Zhao, Meghdad Kurmanji, George Barbulescu, Efi Triantafillou, Peter Triantafillou</p>
-        <p class="publication-summary">Studies the core obstacles behind effective unlearning and lays out practical directions for building more reliable removal methods under real utility constraints.</p>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2406.01257">PDF</a>
-        </div>
+        <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/20ceffa1fcec0f882868e5b891e3e7fa-Abstract-Conference.html">DEPT</a></h3>
+        <span class="publication-badge">ICLR 2025 oral</span>
+        <p class="publication-summary">Decouples token embeddings from the shared model to make decentralised language-model pre-training more flexible.</p>
       </article>
 
       <article class="publication-card">
-        <h3><a href="https://dl.acm.org/doi/pdf/10.1145/3639304">Machine Unlearning in Learned Databases</a></h3>
-        <span class="publication-badge">SIGMOD 2024</span>
-        <p class="publication-authors">Meghdad Kurmanji, Efi Triantafillou, Peter Triantafillou</p>
-        <p class="publication-summary">Introduces unlearning in learned database systems and shows how removal requirements interact with approximation, indexing, and database-facing model maintenance.</p>
-        <div class="publication-links">
-          <a href="https://dl.acm.org/doi/pdf/10.1145/3639304">PDF</a>
-        </div>
+        <h3><a href="https://arxiv.org/abs/2612.08698">DiSteal</a></h3>
+        <span class="publication-badge">2026 preprint</span>
+        <p class="publication-summary">A protocol for comparing unauthorised model distillation and its defences across capability transfer, utility, cost, and detectability.</p>
       </article>
 
       <article class="publication-card">
-        <h3><a href="https://arxiv.org/pdf/2302.09880.pdf">Towards Unbounded Machine Unlearning</a></h3>
-        <span class="publication-badge">NeurIPS 2023</span>
-        <p class="publication-authors">Meghdad Kurmanji, Peter Triantafillou, Jamie Hayes, Efi Triantafillou</p>
-        <p class="publication-summary">Explores scalable unlearning beyond narrow one-shot settings, focusing on repeated removal requests and stable model performance over time.</p>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2302.09880.pdf">PDF</a>
-        </div>
+        <h3><a href="https://arxiv.org/abs/2606.26294">The Red Queen Gödel Machine</a></h3>
+        <span class="publication-badge">2026 preprint</span>
+        <p class="publication-summary">Studies how self-improving agents and their evaluators can evolve together as the criteria for improvement change.</p>
       </article>
 
-      <article class="publication-card publication-card-wide">
-        <a href="/publications/">Full Bibliography</a>
+      <article class="publication-card">
+        <h3><a href="https://arxiv.org/abs/2609.03662">Extracting Forgotten Prompts</a></h3>
+        <span class="publication-badge">2026 preprint</span>
+        <p class="publication-summary">Tests whether prompts can still be recovered from models after targeted unlearning.</p>
       </article>
     </div>
+    <a class="news-link home-section-link" href="{{ '/publications/' | relative_url }}">View all publications</a>
   </section>
   <section class="home-section">
     <h2>News</h2>

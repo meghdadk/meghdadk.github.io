@@ -9,8 +9,8 @@
 \definecolor{ink}{HTML}{163D65}
 \definecolor{soft}{HTML}{414D59}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
-\setlist[itemize]{leftmargin=1.2em,itemsep=2pt,topsep=2pt,parsep=0pt}
+\setlength{\parskip}{3pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt,parsep=0pt}
 \titleformat{\section}{\large\bfseries\color{ink}}{}{0pt}{}[\vspace{1pt}\titlerule]
 \titlespacing*{\section}{0pt}{12pt}{5pt}
 \pagestyle{fancy}
@@ -19,7 +19,7 @@
 \fancyfoot[L]{\footnotesize\color{soft} Meghdad Kurmanji}
 \fancyfoot[R]{\footnotesize\color{soft}\thepage}
 \newcommand{\role}[2]{\Needspace{3\baselineskip}\noindent\textbf{#1}\hfill{\small\color{soft} #2}\par}
-\newcommand{\pub}[2]{\noindent #1\par\vspace{-2pt}{\small\color{soft} #2}\par}
+\newcommand{\pub}[2]{\noindent #1\enspace{\small\color{soft} (#2)}\par}
 \begin{document}
 {\Huge\bfseries\color{ink} Meghdad Kurmanji}\par
 Cambridge, UK\par
@@ -32,7 +32,7 @@ Cambridge, UK\par
 \begin{itemize}
 \item Build event-level benchmarks for tool-using AI agents, with labels tied to individual actions and the evidence available at each point in a trajectory.
 \item Develop and evaluate streaming safety monitors using safeguard models and linear probes, measuring detection accuracy, false alarms, warning timing and inference overhead.
-\item Evaluate the reliability of safeguards and the privacy and utility trade-offs of machine unlearning.
+\item Study whether unlearned models still leak information and evaluate defences against unauthorised model distillation through DiSteal.
 \item Investigate whether safety representations and linear probes can transfer across models after alignment.
 \item Supervise PhD, MPhil and undergraduate researchers. Projects I have mentored have led to papers at leading research venues.
 \end{itemize}
@@ -45,9 +45,10 @@ Cambridge, UK\par
 \textbf{\color{ink} IQVIA}\par
 \role{Senior AI Research Scientist}{2026--Present}
 \begin{itemize}
-\item Develop language models and evaluation pipelines for longitudinal clinical timelines, including evidence verification and failure analysis.
-\item Built LangGraph and retrieval pipelines for extracting and verifying information from documents.
-\item Developed supervised fine-tuning and reinforcement learning workflows for clinical reasoning.
+\item Continue pre-training and post-training Qwen-based language models for longitudinal clinical timelines, including domain adaptation with clinical codes.
+\item Fine-tune Nemotron-H on public clinical-trial data using LoRA and distributed training with PyTorch FSDP2.
+\item Train clinical reasoning models on synthetic traces and with GRPO. Built LangGraph workflows for document extraction and verification.
+\item Lead simulation studies evaluating electronic health record foundation models for digital-twin use cases.
 \end{itemize}
 \textbf{\color{ink} University of Warwick}\par
 \role{Graduate Research Assistant}{2020--2024}
@@ -62,6 +63,11 @@ Cambridge, UK\par
 \textbf{BSc, Computer Engineering}, Isfahan University of Technology \hfill {\small 2010--2014}\par
 \newpage
 \section{Selected Publications}
+\pub{\href{https://arxiv.org/abs/2612.08698}{DiSteal: Evaluating Unauthorised Distillation and Its Defences}}{arXiv preprint, 2026}
+\pub{\href{https://arxiv.org/abs/2609.03662}{Extracting Forgotten Prompts from Targeted Unlearned Models}}{arXiv preprint, 2026}
+\pub{\href{https://arxiv.org/abs/2606.26294}{The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators}}{arXiv preprint, 2026}
+\pub{\href{https://arxiv.org/abs/2606.19025}{FoMoE: Breaking the Full-Replica Barrier with a Federation of MoEs}}{arXiv preprint, 2026}
+\pub{\href{https://ojs.aaai.org/index.php/AAAI/article/view/41097}{Editing as Unlearning: Are Knowledge Editing Methods Strong Baselines for Large Language Model Unlearning?}}{AAAI 2026}
 \pub{\href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/3ed6a903be20e1478aa6793f14938091-Abstract-Conference.html}{LLM Unlearning via Neural Activation Redirection (LUNAR)}}{NeurIPS 2025}
 \pub{\href{https://proceedings.neurips.cc/paper_files/paper/2025/hash/9ded239c04ffa90ba51125d13c6c0c39-Abstract-Position_Paper_Track.html}{Bridge the Gaps between Machine Unlearning and AI Regulation}}{NeurIPS 2025, position paper}
 \pub{\href{https://arxiv.org/abs/2406.01257}{What Makes Unlearning Hard and What to Do About It}}{NeurIPS 2024}
@@ -69,7 +75,7 @@ Cambridge, UK\par
 \pub{\href{https://papers.nips.cc/paper_files/paper/2023/hash/062d711fb777322e2152435459e6e9d9-Abstract-Conference.html}{Towards Unbounded Machine Unlearning (SCRUB)}}{NeurIPS 2023}
 \pub{\href{https://proceedings.iclr.cc/paper_files/paper/2026/hash/46a64917ae77556266a5fb4cbc99a201-Abstract-Conference.html}{DES-LOC: Desynced Low Communication Adaptive Optimizers for Foundation Models}}{ICLR 2026}
 \pub{\href{https://arxiv.org/abs/2510.05361}{MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates}}{ICLR 2026}
-\pub{\href{https://openreview.net/forum?id=5A7xphgC0V}{DEPT: Decoupled Embeddings for Pre-training Language Models}}{ICLR 2025, oral}
+\pub{\href{https://proceedings.iclr.cc/paper_files/paper/2025/hash/20ceffa1fcec0f882868e5b891e3e7fa-Abstract-Conference.html}{DEPT: Decoupled Embeddings for Pre-training Language Models}}{ICLR 2025, oral}
 \pub{\href{https://doi.org/10.1007/978-3-032-38410-2_14}{Task-Centric Personalized Federated Fine-Tuning of Language Models (FedRouter)}}{ICANN 2026}
 \pub{\href{https://wrap.warwick.ac.uk/id/eprint/172075/}{Detect, Distill and Update: Learned DB Systems Facing Out of Distribution Data}}{SIGMOD 2023}
 \section{Honours and Research Leadership}
